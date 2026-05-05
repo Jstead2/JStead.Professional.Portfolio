@@ -1,0 +1,177 @@
+"use client";
+
+import { motion } from "framer-motion";
+
+export default function Portfolio() { return ( <div className="min-h-screen bg-white text-gray-900">
+
+{/* HERO */}
+  <section className="px-8 md:px-24 py-24 border-b">
+    <motion.h1
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      className="text-5xl md:text-7xl font-bold"
+    >
+      Jennifer Stead
+    </motion.h1>
+
+    <p className="mt-4 text-xl text-gray-600">
+      Senior Product Manager | B2B SaaS | Enterprise Platforms | Growth & Retention
+    </p>
+
+    <p className="mt-6 max-w-3xl text-gray-700">
+      Strategic product leader with 8+ years of experience delivering enterprise SaaS solutions that drive measurable
+      business outcomes. Proven track record of increasing adoption, retention, and revenue through data-driven
+      product strategy, cross-functional leadership, and scalable system design.
+    </p>
+  </section>
+
+  {/* EXECUTIVE SUMMARY */}
+  <section className="px-8 md:px-24 py-20 border-b">
+    <h2 className="text-3xl font-semibold">Executive Summary</h2>
+    <p className="mt-4 max-w-4xl text-gray-700">
+      Senior Product Manager with deep expertise in product strategy, product-led growth, and enterprise SaaS delivery.
+      Experienced in leading cross-functional teams, aligning OKRs, and building data-driven roadmaps that drive
+      engagement, retention, and revenue growth in competitive B2B markets.
+    </p>
+  </section>
+
+  {/* CASE STUDIES */}
+  <section className="px-8 md:px-24 py-20 border-b">
+    <h2 className="text-3xl font-semibold">Key Product Impact</h2>
+
+    <div className="mt-10 grid md:grid-cols-2 gap-6">
+
+      <div className="p-6 border rounded-2xl">
+        <h3 className="text-xl font-bold">Enterprise Product Redesign</h3>
+        <p className="text-green-600 font-semibold mt-2">+40% usability | +35% adoption</p>
+        <p className="mt-2 text-gray-700">
+          Led redesign of administration and learning platforms at Bigtincan, significantly improving user experience
+          and driving enterprise adoption growth.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-2xl">
+        <h3 className="text-xl font-bold">Retention & Revenue Growth</h3>
+        <p className="text-green-600 font-semibold mt-2">+35% retention | $100M+ ARR impact</p>
+        <p className="mt-2 text-gray-700">
+          Defined and executed multi-year product roadmap aligned to business strategy, directly contributing to
+          retention gains and significant revenue growth.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-2xl">
+        <h3 className="text-xl font-bold">Design System Implementation</h3>
+        <p className="text-green-600 font-semibold mt-2">+20% development efficiency</p>
+        <p className="mt-2 text-gray-700">
+          Spearheaded Angular-based design system rollout, improving UI consistency and accelerating product delivery
+          across teams.
+        </p>
+      </div>
+
+      <div className="p-6 border rounded-2xl">
+        <h3 className="text-xl font-bold">Go-To-Market Optimization</h3>
+        <p className="text-green-600 font-semibold mt-2">-25% onboarding time</p>
+        <p className="mt-2 text-gray-700">
+          Launched Alpha, Beta, and Early Access programs that improved product readiness and accelerated customer
+          onboarding.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  {/* SKILLS */}
+  <section className="px-8 md:px-24 py-20 border-b">
+    <h2 className="text-3xl font-semibold">Core Competencies</h2>
+
+    <div className="mt-6 flex flex-wrap gap-3">
+      {[
+        "Product Strategy",
+        "Product-Led Growth",
+        "Enterprise SaaS",
+        "Roadmapping & Prioritization",
+        "A/B Testing & Experimentation",
+        "Data Analytics & KPI Optimization",
+        "Cross-Functional Leadership",
+        "OKR Alignment",
+        "UX Optimization",
+        "Go-To-Market Strategy"
+      ].map((skill) => (
+        <span key={skill} className="px-3 py-1 border rounded-full text-sm">
+          {skill}
+        </span>
+      ))}
+    </div>
+  </section>
+
+  {/* TOOLS */}
+  <section className="px-8 md:px-24 py-20 border-b">
+    <h2 className="text-3xl font-semibold">Tools & Platforms</h2>
+
+    <div className="mt-6 flex flex-wrap gap-3">
+      {[
+        "JIRA",
+        "Confluence",
+        "Figma",
+        "Aha!",
+        "Pendo",
+        "Google Analytics",
+        "Tableau",
+        "Power BI",
+        "Miro",
+        "Slack"
+      ].map((tool) => (
+        <span key={tool} className="px-3 py-1 border rounded-full text-sm">
+          {tool}
+        </span>
+      ))}
+    </div>
+  </section>
+
+  {/* EXPERIENCE SNAPSHOT */}
+  <section className="px-8 md:px-24 py-20 border-b">
+    <h2 className="text-3xl font-semibold">Experience</h2>
+
+    <div className="mt-6 max-w-3xl text-gray-700 space-y-4">
+      <p>
+        <strong>Senior Product Manager — Bigtincan (Brainshark)</strong><br />
+        Led enterprise SaaS product strategy, redesign initiatives, and roadmap execution driving adoption, retention,
+        and revenue growth.
+      </p>
+
+      <p>
+        <strong>Product Leadership — Kronos (UKG)</strong><br />
+        Delivered scalable HCM platform enhancements through cross-functional collaboration, improving engagement and
+        customer satisfaction.
+      </p>
+
+      <p>
+        <strong>Product Owner</strong><br />
+        Led Agile delivery, beta programs, and iterative product improvements that enhanced product quality and
+        reduced support overhead.
+      </p>
+    </div>
+  </section>
+
+  {/* CONTACT */}
+  <section className="px-8 md:px-24 py-20">
+    <h2 className="text-3xl font-semibold">Let’s Connect</h2>
+    <p className="mt-4 text-gray-700">
+      Open to Senior Product Manager opportunities in enterprise SaaS, growth, and platform strategy.
+    </p>
+
+    <a
+      href="mailto:jennifer.stead1981@gmail.com"
+      className="inline-block mt-6 px-6 py-3 bg-black text-white rounded-xl"
+    >
+      Contact Me
+    </a>
+  </section>
+
+  <footer className="p-6 text-center text-sm text-gray-500">
+    © {new Date().getFullYear()} Jennifer Stead
+  </footer>
+
+</div>
+
+); }
